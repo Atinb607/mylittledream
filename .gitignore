@@ -1,0 +1,9 @@
+node_modules/
+dist/
+admin-panel/node_modules/
+admin-panel/dist/
+local-data/
+.env
+.env.local
+.env.production
+*.log
